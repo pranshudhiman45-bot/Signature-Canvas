@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signature Here</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="container">
+            <div class="signature-container">
+                <canvas class="signature-pad" width="735" height="350"></canvas>
+                <div class="btn">
+                    <button class="clear-btn">Clear</button>
+                    <button class="save-btn">Save</button>
+                    <div onclick="colorChange(this)" class="color-container" style="background: red;"></div>
+                    <div onclick="colorChange(this)" class="color-container" style="background: blue"></div>
+                    <div onclick="colorChange(this)" class="color-container" style="background:green;"></div>
+                    <div onclick="colorChange(this)" class="color-container" style="background: yellow;"></div>
+                    <input oninput="drawColor = this.value" type="color" class="color-picker">
+                    <input onInput="drawWidth= this.value" type="range" class="pen-range" min="1" max="15">
+                </div>
+            </div>
+        </div>
+        <div class="show"></div>
+    </div>
+    <script src="main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+}
+body{
+    background-color: rgb(206, 218, 189);
+}
+       /* Top class containers */
+.container-fluid{
+    display: flex;
+    width: 100vw;
+    height: auto;
+    margin: 50px 0 0 0;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+
+}
+.container{
+   width: 800px;
+   height: 500px;
+   background-color: #ffffff;
+    border-radius:10px;
+    margin-top: 40px ;
+}
+
+     /* canvas.....  */
+     
+canvas{
+    margin: 30px;
+    border: solid green;
+    border-radius: 10px;
+}
+
+     /* button of canvas..... */
+
+.btn{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-left:30px;
+}
+.btn button{
+    width: 90px;
+    height: 50px;
+    font-size: 20px;
+border-radius: 10px;
+cursor: pointer;
+}
+.color-container{
+    height: 20px;
+    width: 30px;
+    cursor: pointer;
+    border-radius: 50%;
+    border: 2px solid black;
+}
+
+      /* show display..... */
+
+.show{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 500px ;
+height: 230px;
+}
+.signature-img{
+    width: 100px;
+    height: 100px;
+}
